@@ -1,0 +1,54 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git
+.git/
+.github/
+.gitignore
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+tests/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+requirements-dev.txt
+
+# AI model weights
+models/
+*.pt
+*.pth
+*.onnx
+
+# Generated outputs
+outputs/
+logs/
+*.log
+
+# Documentation
+README.md
+assets/demo/
+assets/results/
+assets/screenshots/
+
+# Operating system files
+.DS_Store
+Thumbs.db

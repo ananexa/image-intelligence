@@ -1,0 +1,81 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Machine Learning Models
+models/
+weights/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.joblib
+*.safetensors
+
+# Datasets
+data/
+datasets/
+*.npy
+*.npz
+
+# Generated Files
+outputs/
+predictions/
+uploads/
+temp/
+tmp/
+
+# Logs
+logs/
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Experiment Tracking
+mlruns/
+wandb/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+docker-compose.override.yml
