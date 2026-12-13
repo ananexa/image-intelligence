@@ -10,7 +10,6 @@ from torchvision.models.detection import (
 
 from app.config import DETECTION_THRESHOLD
 
-
 logger = logging.getLogger(__name__)
 
 

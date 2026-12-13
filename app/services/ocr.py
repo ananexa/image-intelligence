@@ -8,7 +8,6 @@ from PIL import Image
 
 from app.config import OCR_LANGUAGES, OCR_THRESHOLD
 
-
 logger = logging.getLogger(__name__)
 
 

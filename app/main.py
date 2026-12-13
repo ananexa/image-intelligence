@@ -3,7 +3,7 @@ import logging
 from contextlib import asynccontextmanager
 from time import perf_counter
 
-from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi import FastAPI, HTTPException, UploadFile
 from PIL import Image, UnidentifiedImageError
 from starlette.concurrency import run_in_threadpool
 
@@ -84,7 +84,7 @@ def health_check():
     tags=["Image Analysis"],
 )
 async def analyze_image(
-    file: UploadFile = File(...),
+    file: UploadFile,
 ):
     """Upload and analyze an image."""
 
